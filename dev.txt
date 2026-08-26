@@ -2,4 +2,14 @@ Players:
     id : int | user id
     guild : int | guild id
     House Points: int
+    JOined :
+
+House:
+    id: uuid
+    guild id:
+    Players: List : discord.Member
+    State: Active | Closed | Finshed
+    Created at:
+    Ended at:
+
 
